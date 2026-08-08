@@ -11,7 +11,12 @@ public class TestAppApplication {
 
 	@RequestMapping("/")
 	public String hello() {
-		return "Hello, World!";
+		return "Hello, World!"; 
+	}
+
+	@RequestMapping("/")
+	public String test() {
+		return "Hello, World!"; 
 	}
 	public static void main(String[] args) {
 		SpringApplication.run(TestAppApplication.class, args);
